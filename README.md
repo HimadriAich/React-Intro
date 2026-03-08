@@ -85,17 +85,32 @@ But strings can be passed normally
 
 *****************************************
 
+## Routing & Layouts in ReactJS
+Router(Contains all the routes) >> Routes > Route
 
+/contact, /aboutUs, /signIn, /signUp
 
+To get the Router:
+npm i react-router-dom
 
+Workflow wrt your routes:
+>> index.js >> App.js(known as the Browser Router) >> having different routes
 
+## Workflow: index.js >> App.js >> pages
 
+## Layouts
+lets assume a single page appliction (having different section/components)
 
+layouts refers to the different parts of a component
 
+EG.
+//webpage
+>> /contact, /aboutUs, /signIn, /signUp
 
+Layouts:- (HOC || High Order Component)
+/parentSignInAndUp  (a common layout having both /signIn, /signUp)
+>> Nav & Footer
 
-
-
-
+<!--HOC can add additional features/info to the existing components-->
 
 
