@@ -50,3 +50,52 @@ npm start
 ****************************
 FLOW OF CODE:
 index.js(in src folder) -> App.js -> ClassComponent & FunctionComponent (in components folder)
+
+
+## Components and Workflow
+## State & props
+
+
+### State => Data reqd. for a component
+
+### Hooks package -> useState(), setState() => used to access a State
+import {useState} from 'react';
+
+Syntax to use:-
+const [variable, function] = useState();
+
+const [count, setCount] = useState();
+
+const [num, setNum] = useState(0);    // 0 is the default value
+num += 1;
+
+if there is a button and we on clicking it, setNum function is called
+so the value increases by 1 => so from 0 to 1
+
+
+### Props
+To pass info from one component to another component
+
+## Direction: Parent node(App.js) -> Child node (Class or FunctionComponent.jsx)
+
+Syntax:
+<FunctionComponent name = "Devtown" age = {20}>    // cannot write a number here directly, either within {} or within double quotes
+But strings can be passed normally
+
+
+*****************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
