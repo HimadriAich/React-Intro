@@ -7,6 +7,10 @@ import React, {useState} from 'react';   // React is a library for building user
 /*we can write even like this:
 
 const FunctionComponent = () => { ................. then the same code*/
+/* function FunctionComponent(props)
+after that in the h4 tag we can write like this:
+<h4>My Company is: {props.name}, it is of {props.age} years old and the author is {props.author}</h4>
+ */
 
 function FunctionComponent({name, age, author, setName}) {   // Creating a functional component named FunctionComponent. Functional components are simpler and easier to read compared to class components, and they can use hooks to manage state and side effects.
   
