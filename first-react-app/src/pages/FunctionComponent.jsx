@@ -12,6 +12,11 @@ after that in the h4 tag we can write like this:
 <h4>My Company is: {props.name}, it is of {props.age} years old and the author is {props.author}</h4>
  */
 
+// importing HOC layout
+import BaseHoc from '../HOC(layouts)/BaseHoc';   // Importing the BaseHoc higher-order component from the HOC(layouts) folder. This allows us to use the BaseHoc to wrap our components and provide them with additional functionality or styling as needed. By importing BaseHoc, we can enhance our components with common features or layouts without modifying their original implementation.
+
+
+/************************************* */
 function FunctionComponent({name, age, author, setName}) {   // Creating a functional component named FunctionComponent. Functional components are simpler and easier to read compared to class components, and they can use hooks to manage state and side effects.
   
   const [count, setCount] = useState(0);   // Using the useState hook to create a state variable named count and a function named setCount to update it. The initial value of count is set to 0. This allows us to manage the state of our component and update it when needed.
@@ -21,7 +26,7 @@ function FunctionComponent({name, age, author, setName}) {   // Creating a funct
   const reduceCount = () => {   // Creating a function named reduceCount that will be called when the decrement button is clicked. This function will update the count state variable by decrementing it by 1.
     setCount(count - 1);   // Updating the count state variable by decrementing it by 1 using the setCount function.
   }
-
+// const {name, age, author} = props;   // Destructuring the props object to extract the name, age, and author properties. This allows us to use these values directly in our JSX without having to reference props.name, props.age, and props.author each time.
   return (
     <div className="App">
           <p>This is Function Components</p>     {/* this is a simple paragraph element */}
@@ -41,7 +46,7 @@ function FunctionComponent({name, age, author, setName}) {   // Creating a funct
   );
 }
 
-export default FunctionComponent;   // Exporting the FunctionComponent so that it can be imported and used in other parts of the application, such as in App.js.
+export default BaseHoc(FunctionComponent);   // Exporting the FunctionComponent so that it can be imported and used in other parts of the application, such as in App.js.
 
 // NOTE: IF WE WANT TO USE JS WITHIN HTML, WE NEED TO USE CURLY BRACES
 // IF WE WANT TO USE HTML WITHIN JS, WE NEED TO USE BACKTICKS (``) AND TEMPLATE LITERALS.
