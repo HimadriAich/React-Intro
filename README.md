@@ -113,4 +113,46 @@ Layouts:- (HOC || High Order Component)
 
 <!--HOC can add additional features/info to the existing components-->
 
+**************************************
+
+## React Life Cycle Methods
+
+render(){
+
+}
+
+cdm means:
+1) componentDidMount(){}  : returns true or false- makes sure your component is reloaded
+
+
+
+1 web page >> 4 components >> 2 components
+
+
+2) componentDidUpdate(){ -makes sure your component is updated 
+input tab => enter
+}
+
+3) componentWillUnmount(){} -if you want to release some memory before closing your component
+When we dont want a component anymore, 
+>> from private to public
+>> so our personal info is not stored
+
+
+*************************************
+## useEffect- 
+
+
+
+
+
+## Book My Show Appln
+HTML5, CSS3, Tailwind, React, MovieDB
+
+react-slicks => carousel
+react-icons
+react-context-api (State-management || redux)
+
+
+
 
